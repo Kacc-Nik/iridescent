@@ -1,0 +1,41 @@
+# Python & Build
+__pycache__/
+*.py[cod]
+*.so
+build/
+dist/
+*.whl
+*.egg-info/
+
+# Environments
+.venv/
+venv/
+env/
+ENV/
+
+# Django
+*.sqlite3
+*.sqlite3-journal
+media/
+staticfiles/
+*.log
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Tests & Tools
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
